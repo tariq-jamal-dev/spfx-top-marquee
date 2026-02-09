@@ -1,0 +1,23 @@
+.marqueeWrapper {
+  background-color: #0078d4; // SharePoint Blue
+  color: #ffffff;
+  display: flex;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 8px 0;
+  overflow: hidden;
+
+  &:hover .marqueeContent {
+    animation-play-state: paused;
+  }
+
+  .marqueeContent {
+    white-space: nowrap;
+    animation: marquee 45s linear infinite;
+    padding-left: 100%;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}

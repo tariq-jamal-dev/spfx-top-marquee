@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <ClientSideComponentInstance
+        Title="TopMarquee"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ComponentId="ee24765a-a47c-4cff-a1b3-e995da0fad30"
+        Properties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </ClientSideComponentInstance>
+</Elements>

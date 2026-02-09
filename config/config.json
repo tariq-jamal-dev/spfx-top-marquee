@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "top-marquee-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/topMarquee/TopMarqueeApplicationCustomizer.js",
+          "manifest": "./src/extensions/topMarquee/TopMarqueeApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "TopMarqueeApplicationCustomizerStrings": "lib/extensions/topMarquee/loc/{locale}.js"
+  }
+}

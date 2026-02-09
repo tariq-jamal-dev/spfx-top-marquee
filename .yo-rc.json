@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.17.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-top-marquee",
+    "libraryId": "35e81390-c522-42d9-b2af-2ff6b6ee6c7b",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-top-marquee",
+    "solutionShortDescription": "spfx-top-marquee description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}
